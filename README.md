@@ -17,3 +17,4 @@ An arrow function is just a shorter and cleaner syntax for writing functions in 
 
 5️⃣ What are template literals?
 ANSWER : 
+Template literals are a cleaner way to write strings in JavaScript. Instead of using single or double quotes you use backticks and then you can directly embed variables or expressions inside the string using ${}. Before template literals people had to manually concatenate strings with + which got messy really fast. Template literals also support multi line strings without any hacks. Its one of those small features that just makes your code so much more readable.
