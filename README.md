@@ -13,6 +13,7 @@ All three are used to loop through arrays but they each have a different purpose
 
 4️⃣ What is an arrow function?
 ANSWER : 
+An arrow function is just a shorter and cleaner syntax for writing functions in JavaScript. Instead of writing the full function keyword you use => which is why its called an arrow function. The behavior is mostly the same as a regular function except arrow functions dont have their own this binding which becomes important when you start working with objects and classes. But at a basic level its just a more modern and compact way to write functions.
 
 5️⃣ What are template literals?
 ANSWER : 
