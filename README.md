@@ -9,7 +9,7 @@ The spread operator is just three dots ... and it basically expands an array or 
 
 3️⃣ What is the difference between map(), filter(), and forEach()?
 ANSWER : 
-
+All three are used to loop through arrays but they each have a different purpose. forEach just runs a function on each element but doesnt return anything new. map also goes through each element but it returns a brand new array with the transformed values. filter goes through the array and returns a new array but only with the elements that match a certain condition. So the key difference is — forEach is just for doing something, map is for transforming, and filter is for selecting.
 
 4️⃣ What is an arrow function?
 ANSWER : 
